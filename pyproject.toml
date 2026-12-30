@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "yt-dlp-flask"
+version = "0.1.0"
+description = "Modern Flask web interface for yt-dlp with format inspection and downloads"
+authors = ["hunter"]
+readme = "README.md"
+packages = [{ include = "yt_dlp_flask" }]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+flask = "^3.1.0"
+yt-dlp = {extras = ["default"], version = "^2026.10.21"}
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.0"
+
+[tool.poetry.scripts]
+yt-dlp-flask = "yt_dlp_flask.app:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
