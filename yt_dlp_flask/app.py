@@ -110,6 +110,6 @@ app = create_app()
 def main() -> None:
     """Run the Flask development server on port 8000 by default."""
     host = os.getenv("HOST", "0.0.0.0")
-    port = int(os.getenv("PORT", "8000"))
+    port = int(os.getenv("PORT", "6000"))
     debug = os.getenv("FLASK_DEBUG", "false").lower() in {"1", "true", "yes"}
     app.run(host=host, port=port, debug=debug)

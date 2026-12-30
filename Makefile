@@ -1,6 +1,6 @@
 .PHONY: help install run start dev test clean docker-build docker-run docker-push docker-publish compose-up compose-down
 
-PORT ?= 8000
+PORT ?= 5100
 HOST ?= 0.0.0.0
 
 IMAGE_NAME ?= yt-dlp-flask
